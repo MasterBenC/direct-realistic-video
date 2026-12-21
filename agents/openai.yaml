@@ -1,0 +1,4 @@
+interface:
+  display_name: "真实感短片导演"
+  short_description: "把生活细节写进视频提示词、拍摄分镜和实拍剪辑时间线"
+  default_prompt: "用 $direct-realistic-video 写一条 15 秒的竖屏舞蹈课提示词，让观众看到学员怎么找到节拍。"
